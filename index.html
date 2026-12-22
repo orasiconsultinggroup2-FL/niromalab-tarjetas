@@ -65,6 +65,7 @@ body{padding:0}.img-ed{border:1px solid #30394b;border-radius:10px;padding:12px;
 <script>
 (async()=>{
 const $=s=>document.querySelector(s), F=$("#ed"), T=$("#tarjeta");
+F.inert=true;$("#estado").textContent="Cargando…";
 const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const db=await new Promise((ok,no)=>{const r=indexedDB.open("niromalab-tarjeta",1);r.onupgradeneeded=()=>r.result.createObjectStore("t");r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)}).catch(()=>null);
 const leer=()=>new Promise(ok=>{if(!db)return ok(null);const r=db.transaction("t").objectStore("t").get("mia");r.onsuccess=()=>ok(r.result||null);r.onerror=()=>ok(null)});
@@ -110,6 +111,7 @@ $("#descargar").onclick=()=>bajar(`<!doctype html><html lang="es"><meta charset=
 const v=s=>String(s||"").replace(/[\\;,]/g,"\\$&").replace(/\n/g," ");
 $("#vc").onclick=()=>bajar(["BEGIN:VCARD","VERSION:3.0","FN:"+v(d.nombre),"N:;"+v(d.nombre)+";;;","ORG:"+v(d.empresa),"TITLE:"+v(d.cargo),tel()?"TEL:+"+tel():"","EMAIL:"+v(d.correo),"ADR:;;"+v(d.direccion)+";;;;","URL:"+v(d.web),"END:VCARD"].filter(Boolean).join("\r\n"),"text/vcard",nombreArchivo()+".vcf");
 $("#borrar").onclick=()=>{if(!confirm("¿Borrar tu tarjeta guardada en este equipo?"))return;const t=db.transaction("t","readwrite");t.objectStore("t").delete("mia");t.oncomplete=()=>location.href=location.pathname};
-pintar();
+pintar();F.inert=false;$("#estado").textContent="Listo";
+addEventListener("pagehide",()=>{if(db)db.transaction("t","readwrite").objectStore("t").put(d,"mia")});
 })();
 </script></body></html>
