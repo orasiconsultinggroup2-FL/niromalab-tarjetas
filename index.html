@@ -1,0 +1,115 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Mi tarjeta · NiromaLab</title><link rel="apple-touch-icon" href="icono.png">
+<style>
+:root{color-scheme:dark;--bg:#080a0f;--violet:#a78bfa;--cyan:#22d3ee;--muted:#a3acbf;--line:#283044;--panel:#10141e}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 65% 0,#201938,transparent 45%),var(--bg);color:#f4f6fa;font:15px/1.5 system-ui,sans-serif}button,input,textarea{font:inherit}button,a{touch-action:manipulation}a{color:inherit}button{cursor:pointer}header{max-width:1180px;margin:auto;padding:28px 24px 14px;display:flex;align-items:center;justify-content:space-between;gap:15px}header img{width:54px;height:54px;object-fit:contain}header h1{font-size:22px;margin:0}header p{color:var(--muted);margin:3px 0}header .status{font-size:12px;color:var(--cyan);border:1px solid #244853;border-radius:30px;padding:6px 12px}nav{max-width:1180px;margin:auto;padding:10px 24px;display:flex;gap:8px;flex-wrap:wrap}nav button{border:1px solid var(--line);border-radius:8px;color:#b9c2d0;background:var(--panel);padding:10px 16px}nav button[aria-selected=true]{background:#3b2f65;color:white;border-color:var(--violet)}main{max-width:1180px;margin:auto;padding:20px 24px 40px;display:grid;grid-template-columns:minmax(280px,440px) 1fr;gap:44px;align-items:start}.preview{display:flex;justify-content:center}.phone{width:100%;max-width:395px;border:1px solid #30374a;border-radius:26px;overflow:hidden;background:#10131d;box-shadow:0 20px 45px #0007}.card{padding:25px;color:#edf1fb;background:radial-gradient(ellipse at 50% 0,#252343,transparent 48%),#0c1019}.hero{text-align:center;position:relative;padding:5px 0 16px}.official{display:block;width:64px;height:64px;object-fit:contain;margin:0 auto 10px}.photo{width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px solid #9f87f3;margin:0 auto 14px;display:grid;place-items:center;color:#c4b6fc;background:#29263d;font-size:34px;font-weight:700;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover}.card h2{font-size:25px;line-height:1.13;margin:0 0 6px;letter-spacing:-.5px}.role{color:#c2b1ff;margin:0;font-size:14px}.company{color:var(--cyan);margin:3px 0;font-weight:650}.tag{font-size:14px;margin:16px 0 0;line-height:1.4;color:#d3d9e8}.info{margin:0 0 16px;padding:12px 15px;border:1px solid #29364d;border-radius:12px;background:#141b29}.info-row{display:flex;gap:10px;padding:8px 0;align-items:flex-start;font-size:13px;overflow-wrap:anywhere}.info-row+.info-row{border-top:1px solid #263247}.info-row span:first-child{min-width:26px;color:var(--cyan);font-weight:650}.info-row small{display:block;color:#9ba7ba;font-size:11px}.info-row a{text-decoration:none}.info-row a:hover{text-decoration:underline}.section{font-size:13px;margin:18px 0 7px;color:#dce2ef;font-weight:700}.services{display:grid;gap:7px;margin-bottom:20px}.services div{padding:10px 12px;background:#1a2032;border-radius:8px;font-size:13px;border-left:2px solid #a78bfa}.primary,.secondary{display:block;width:100%;text-align:center;border-radius:10px;padding:12px;margin:7px 0;text-decoration:none;font-weight:650;font-size:14px;border:1px solid transparent}.primary{background:#187e48;color:white}.secondary{background:#212c46;border-color:#384867;color:white}.secondary:disabled,.primary:disabled{opacity:.45;cursor:default}.credit{text-align:center;font-size:10px;color:#8993a5;margin:22px 0 0;letter-spacing:.15px}.credit span{white-space:nowrap}.personal{background:linear-gradient(160deg,#eae8e2,#faf9f6 48%);color:#20242a}.personal .photo{background:#d9dedc;border-color:#a0aeac;color:#536261}.personal .role{color:#445b61}.personal .company{color:#235b62}.personal .tag,.personal .section{color:#344b50}.personal .info{background:#fff;border-color:#d8dcd7}.personal .info-row+.info-row{border-color:#e7e9e4}.personal .info-row span:first-child{color:#325f60}.personal .info-row small{color:#647477}.personal .secondary{background:#294d51;border-color:#294d51}.personal .credit{color:#66716e}.enterprise{background:linear-gradient(155deg,#1b263c,#10131d 45%)}.enterprise .photo{border-color:#56c7ce}.enterprise .services div{border-left-color:#22d3ee}.editor{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:22px}.editor h2{font-size:20px;margin:0}.editor p{color:var(--muted);font-size:13px;margin:4px 0 15px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:5px;color:#c6cddd;font-size:12px}.field.full{grid-column:1/-1}.field input,.field textarea{background:#0b0e16;border:1px solid #30394b;color:#edf1fb;border-radius:7px;padding:10px;width:100%;min-width:0}.field textarea{resize:vertical;min-height:70px}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.actions button{border:1px solid #43517b;background:#303c62;color:white;padding:11px 15px;border-radius:8px;font-weight:600}.actions button:first-child{background:#7050ba}.note{color:#9ca7b9;font-size:12px;margin-top:13px}.notice{margin:0 0 12px;color:#c1b5ea;font-size:12px;text-align:center}@media(max-width:780px){header{padding:20px 16px 10px}header .status{display:none}nav{padding:10px 16px}nav button{flex:1 1 40%;font-size:13px;padding:9px}main{padding:18px 16px;grid-template-columns:1fr;gap:24px}.editor{padding:16px}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}}
+
+.theme-swatches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.theme-option{border:1px solid #374255;border-radius:9px;background:#0b111b;color:#e4e8f0;padding:6px;font:12px system-ui;text-align:center;min-width:0}
+.theme-option[aria-pressed=true]{outline:2px solid #a78bfa;outline-offset:1px}
+.theme-sample{display:block;height:38px;border-radius:5px;margin:0 0 5px;background:var(--sample);border:1px solid #ffffff30}
+.theme-option:last-child .theme-sample{background:linear-gradient(130deg,#566f96,#1d4250 48%,#a58c75)}
+.card.theme-ejecutivo{background:linear-gradient(145deg,#263044,#111724 65%);color:#e9dec7}
+.card.theme-minimalista{background:linear-gradient(155deg,#eae8e2,#faf9f6 60%);color:#20242a}
+.card.theme-tecnologico{background:radial-gradient(ellipse at 30% 0,#3b217b,#170e32 65%);color:#f0e9ff}
+.card.theme-corporativo{background:linear-gradient(150deg,#124478,#102d50 65%);color:white}
+.card.theme-elegante{background:linear-gradient(150deg,#285b4e,#122f2a 65%);color:#f9eed8}
+.card.theme-creativo{background:linear-gradient(150deg,#894c7e,#412746 70%);color:#fff3e9}
+.card.theme-libre{background-color:#20283b;background-image:linear-gradient(180deg,rgba(7,12,22,.55),rgba(7,12,22,.86)),var(--custom-bg,linear-gradient(130deg,#566f96,#1d4250,#a58c75));background-position:center;background-size:cover;color:#fff}
+.card:not(.theme-minimalista) .info{background:#101825df;border-color:#ffffff30;color:#f1f4fb}
+.card:not(.theme-minimalista) .info-row small,.card:not(.theme-minimalista) .credit{color:#c7ceda}
+.card:not(.theme-minimalista) .role,.card:not(.theme-minimalista) .tag,.card:not(.theme-minimalista) .section{color:#e2e7f4}
+.card:not(.theme-minimalista) .company,.card:not(.theme-minimalista) .info-row span:first-child{color:#8de4f4}
+.card:not(.theme-minimalista) .secondary{background:#1e304ad9;color:white}
+.card:not(.theme-minimalista) .services div{background:#172538de;color:#fff}
+.card.theme-minimalista .photo{background:#d9dedc;border-color:#a0aeac;color:#536261}
+.card.theme-minimalista .role,.card.theme-minimalista .tag,.card.theme-minimalista .section{color:#445b61}
+.card.theme-minimalista .company,.card.theme-minimalista .info-row span:first-child{color:#235b62}
+.card.theme-minimalista .info{background:#fff;border-color:#d8dcd7;color:#20242a}
+.card.theme-minimalista .info-row small,.card.theme-minimalista .credit{color:#66716e}
+.card.theme-minimalista .info-row+.info-row{border-color:#e7e9e4}
+.card.theme-minimalista .services div{background:#e7e9e4;color:#344b50}
+.card.theme-minimalista .secondary{background:#294d51;border-color:#294d51;color:white}
+@media(max-width:390px){.theme-swatches{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.official-light{position:relative}
+.official-light img{position:absolute;inset:0;width:100%;height:100%}
+.official-light img:first-child{clip-path:polygon(0 0,100% 0,100% 100%,61.33% 100%,61.33% 56.25%,0 56.25%)}
+.official-light img:last-child{clip-path:inset(56.25% 38.67% 0 0);filter:brightness(.15)}
+
+body{padding:0}.img-ed{border:1px solid #30394b;border-radius:10px;padding:12px;margin-top:14px}.img-ed b{font-size:13px}
+.img-ed label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;color:#c6cddd;margin-top:6px}.img-ed input[type=range]{flex:0 0 62%}
+.img-ed select,.editor select{background:#0b0e16;color:#edf1fb;border:1px solid #30394b;border-radius:7px;padding:8px}
+.redes{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}.redes a{background:#1e304a;color:#fff;border-radius:8px;padding:7px 10px;font-size:12px;text-decoration:none}
+#estado{color:#8de4f4;font-size:12px}</style>
+<body><header><div><h1>Mi tarjeta digital</h1><p>Se guarda sola en este equipo</p></div><span id="estado" role="status"></span></header>
+<main>
+<div class="preview"><div class="phone"><article class="card" id="tarjeta"></article></div></div>
+<form class="editor" id="ed" autocomplete="off">
+<h2>Personaliza</h2>
+<div class="fields">
+<label class="field">Tipo<select name="tipo"><option value="personal">Personal</option><option value="enterprise">Empresarial</option></select></label>
+<label class="field">Diseño<select name="tema"><option>libre</option><option>ejecutivo</option><option>minimalista</option><option>tecnologico</option><option>corporativo</option><option>elegante</option><option>creativo</option></select></label>
+<label class="field full">Nombre<input name="nombre"></label>
+<label class="field">Cargo<input name="cargo"></label><label class="field">Empresa<input name="empresa"></label>
+<label class="field">Teléfono / WhatsApp<input name="telefono" inputmode="tel"></label><label class="field">Correo<input name="correo" type="email"></label>
+<label class="field full">Dirección<input name="direccion"></label><label class="field full">Web<input name="web"></label>
+<label class="field full">LinkedIn<input name="linkedin"></label>
+<label class="field">Facebook<input name="facebook"></label><label class="field">Instagram<input name="instagram"></label>
+<label class="field">TikTok<input name="tiktok"></label><label class="field">YouTube<input name="youtube"></label>
+<label class="field">X<input name="x"></label><label class="field">Otra red (enlace)<input name="otra"></label>
+<label class="field full">Servicios (uno por línea)<textarea name="servicios"></textarea></label>
+</div>
+<div class="img-ed" data-k="foto"></div><div class="img-ed" data-k="fondo"></div>
+<div class="actions"><button type="button" id="descargar">Descargar mi tarjeta</button><button type="button" id="vc">Guardar contacto</button><button type="button" id="borrar">Empezar de cero</button></div>
+<p class="note">Tus datos quedan solo en este navegador. El enlace público propio, el QR y la recuperación por correo todavía no están disponibles. Desarrollado por NiromaLab</p>
+</form></main>
+<script>
+(async()=>{
+const $=s=>document.querySelector(s), F=$("#ed"), T=$("#tarjeta");
+const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const db=await new Promise((ok,no)=>{const r=indexedDB.open("niromalab-tarjeta",1);r.onupgradeneeded=()=>r.result.createObjectStore("t");r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)}).catch(()=>null);
+const leer=()=>new Promise(ok=>{if(!db)return ok(null);const r=db.transaction("t").objectStore("t").get("mia");r.onsuccess=()=>ok(r.result||null);r.onerror=()=>ok(null)});
+const vacio={tipo:"personal",tema:"libre",nombre:"",ajustes:{}};
+let d=await leer();
+const de=new URLSearchParams(location.search).get("t");
+if(!d&&de&&/^[a-z-]+$/.test(de))d=await fetch(de+"/datos.json").then(r=>r.ok?r.json():null).catch(()=>null);
+d=Object.assign({},vacio,d||{});d.ajustes=d.ajustes||{};
+let espera;const guardar=()=>{clearTimeout(espera);$("#estado").textContent="Guardando…";espera=setTimeout(()=>{if(!db){$("#estado").textContent="Este navegador no permite guardar";return}
+ const t=db.transaction("t","readwrite");t.objectStore("t").put(d,"mia");t.oncomplete=()=>$("#estado").textContent="Guardado ✓";t.onerror=()=>$("#estado").textContent="No se pudo guardar"},300)};
+const imgs={};const cargar=src=>new Promise(ok=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>ok(null);i.src=src});
+const medida={foto:[384,384],fondo:[790,1400]};const salida={};
+const def={modo:"rellenar",zoom:100,x:0,y:0,luz:100};
+function procesar(k){const i=imgs[k];if(!i){salida[k]="";return}const a=Object.assign({},def,d.ajustes[k]),[W,H]=medida[k],c=document.createElement("canvas");c.width=W;c.height=H;const g=c.getContext("2d");
+ const e=(a.modo==="ajustar"?Math.min:Math.max)(W/i.width,H/i.height)*a.zoom/100,w=i.width*e,h=i.height*e;
+ g.filter="brightness("+a.luz+"%)";g.drawImage(i,(W-w)/2+a.x/100*W,(H-h)/2+a.y/100*H,w,h);salida[k]=c.toDataURL(k==="foto"?"image/png":"image/webp",.9)}
+function enlace(u,base){u=(u||"").trim();if(!u)return"";if(/^https?:\/\//i.test(u))return u;if(base&&!u.includes("."+"com"))return base+u.replace(/^@/,"");return"https://"+u}
+const tel=()=>{let n=(d.telefono||"").replace(/\D/g,"");if(n.length===9&&n[0]==="9")n="51"+n;return n};
+const fila=(i,t,v,h)=>v?`<div class="info-row"><span>${i}</span><div><small>${t}</small>${h?`<a href="${esc(h)}" target="_blank" rel="noopener noreferrer">${esc(v)}</a>`:esc(v)}</div></div>`:"";
+function html(){const redes=[["Facebook",d.facebook,"https://facebook.com/"],["Instagram",d.instagram,"https://instagram.com/"],["TikTok",d.tiktok,"https://tiktok.com/@"],["YouTube",d.youtube,"https://youtube.com/@"],["X",d.x,"https://x.com/"],["Otra red",d.otra,""]].filter(r=>(r[1]||"").trim()).map(r=>`<a href="${esc(enlace(r[1],r[2]))}" target="_blank" rel="noopener noreferrer">${r[0]}</a>`).join("");
+ const serv=(d.servicios||"").split("\n").filter(s=>s.trim()).map(s=>`<div>${esc(s)}</div>`).join("");
+ const inicial=esc((d.nombre||"?").trim().charAt(0).toUpperCase());
+ return `<div class="hero"><div class="photo">${salida.foto?`<img src="${salida.foto}" alt="Foto">`:inicial}</div><h2>${esc(d.nombre||"Tu nombre")}</h2><p class="role">${esc(d.cargo)}</p><p class="company">${esc(d.empresa)}</p></div>
+ <div class="info">${fila("⌖",d.tipo==="personal"?"Dirección":"Dirección del trabajo",d.direccion)}${fila("↗",d.tipo==="personal"?"Web":"Web del trabajo",d.web,enlace(d.web))}${fila("@","Correo",d.correo,d.correo&&"mailto:"+d.correo)}${fila("☎","Teléfono",d.telefono,tel()&&"tel:+"+tel())}${fila("in","LinkedIn",d.linkedin,enlace(d.linkedin,"https://linkedin.com/in/"))}</div>
+ ${redes?`<div class="redes">${redes}</div>`:""}${serv?`<div class="section">Servicios</div><div class="services">${serv}</div>`:""}
+ ${tel()?`<a class="primary" href="https://wa.me/${tel()}" target="_blank" rel="noopener noreferrer">Conversar por WhatsApp</a>`:""}<div class="credit">Desarrollado por NiromaLab</div>`}
+function pintar(){T.className="card "+d.tipo+" theme-"+d.tema;T.style.setProperty("--custom-bg",salida.fondo?`url(${salida.fondo})`:"");if(!salida.fondo)T.style.removeProperty("--custom-bg");T.innerHTML=html()}
+for(const caja of document.querySelectorAll(".img-ed")){const k=caja.dataset.k,a=Object.assign({},def,d.ajustes[k]);
+ const r=(n,t,min,max)=>`<label>${t}<input type="range" data-a="${n}" min="${min}" max="${max}" value="${a[n]}"></label>`;
+ caja.innerHTML=`<b>${k==="foto"?"Imagen circular":"Fondo"}</b><label>Imagen<input type="file" accept="image/*"></label><label>Modo<select data-a="modo"><option value="rellenar">Rellenar</option><option value="ajustar">Ajustar</option></select></label>${r("zoom","Zoom",50,300)}${r("x","Horizontal",-50,50)}${r("y","Vertical",-50,50)}${r("luz","Luminosidad",40,160)}`;
+ caja.querySelector("select").value=a.modo;
+ caja.addEventListener("input",async e=>{e.stopPropagation();if(e.target.type==="file"){const f=e.target.files[0];if(!f)return;
+   const src=await new Promise(ok=>{const l=new FileReader();l.onload=()=>ok(l.result);l.readAsDataURL(f)});const i=await cargar(src);if(!i){alert("No se pudo leer esa imagen");return}d[k]=src;imgs[k]=i;d.ajustes[k]={}}
+  else{d.ajustes[k]=Object.assign({},def,d.ajustes[k],{[e.target.dataset.a]:e.target.type==="range"?+e.target.value:e.target.value})}
+  procesar(k);pintar();guardar()});
+ if(d[k]){imgs[k]=await cargar(d[k]);procesar(k)}}
+for(const el of F.elements)if(el.name)el.value=d[el.name]||el.value&&el.tagName==="SELECT"&&el.value||"";
+F.addEventListener("input",e=>{if(!e.target.name)return;d[e.target.name]=e.target.value;pintar();guardar()});
+F.addEventListener("submit",e=>e.preventDefault());
+const nombreArchivo=()=>(d.nombre||"tarjeta").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^A-Za-z0-9]+/g,"-");
+const bajar=(txt,tipo,n)=>{const a=document.createElement("a"),u=URL.createObjectURL(new Blob([txt],{type:tipo}));a.href=u;a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(u),500)};
+$("#descargar").onclick=()=>bajar(`<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(d.nombre)}</title><style>${document.querySelector("style").textContent}</style><body style="padding:20px"><div class="preview"><div class="phone">${T.outerHTML}</div></div></body></html>`,"text/html","Tarjeta-"+nombreArchivo()+".html");
+const v=s=>String(s||"").replace(/[\\;,]/g,"\\$&").replace(/\n/g," ");
+$("#vc").onclick=()=>bajar(["BEGIN:VCARD","VERSION:3.0","FN:"+v(d.nombre),"N:;"+v(d.nombre)+";;;","ORG:"+v(d.empresa),"TITLE:"+v(d.cargo),tel()?"TEL:+"+tel():"","EMAIL:"+v(d.correo),"ADR:;;"+v(d.direccion)+";;;;","URL:"+v(d.web),"END:VCARD"].filter(Boolean).join("\r\n"),"text/vcard",nombreArchivo()+".vcf");
+$("#borrar").onclick=()=>{if(!confirm("¿Borrar tu tarjeta guardada en este equipo?"))return;const t=db.transaction("t","readwrite");t.objectStore("t").delete("mia");t.oncomplete=()=>location.href=location.pathname};
+pintar();
+})();
+</script></body></html>
